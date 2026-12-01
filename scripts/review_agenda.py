@@ -44,8 +44,17 @@ NOTICE_CSV = os.path.join(DATA_DIR, "hscity_notices.csv")
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 
-WAIT_SECONDS = int(os.environ.get("REVIEW_WAIT_SECONDS", "600"))   # 10분
-POLL_INTERVAL = 20
+# 답장 대기: 5시간. 새벽·업무 중에 와도 답할 수 있게 한다.
+# GitHub 호스팅 러너 잡 한도가 6시간이라 그 안에서 끝나야 한다.
+WAIT_SECONDS = int(os.environ.get("REVIEW_WAIT_SECONDS", "18000"))
+POLL_INTERVAL = 30
+
+# 예약(schedule) 실행이 밀려 밤에 도착하면 보내지 않는다 (잠든 시간에 온 목록은 못 본다).
+# 낮 12:31 백업 예약이 대신 돈다. 수동 실행(workflow_dispatch)에는 적용하지 않는다.
+NIGHT_GUARD = os.environ.get("REVIEW_NIGHT_GUARD", "") == "1"
+SEND_FROM_HOUR = 7      # KST 이 시각부터
+SEND_UNTIL_HOUR = 21    # KST 이 시각 전까지 발송
+SENT_MARK = os.path.join("state", "agenda_review_last.txt")
 
 NEWS_DAYS = 21          # 구글 뉴스를 이 기간만 본다
 NOTICE_DAYS = 45        # 고시 후보는 이 기간만
@@ -80,6 +89,42 @@ def today_kst():
 
 def log(*args):
     print(*args, flush=True)
+
+
+def fmt_wait(sec):
+    """대기 시간을 사람이 읽는 말로. 600→10분, 18000→5시간."""
+    if sec >= 3600 and sec % 3600 == 0:
+        return "{}시간".format(sec // 3600)
+    if sec >= 3600:
+        return "{}시간 {}분".format(sec // 3600, (sec % 3600) // 60)
+    return "{}분".format(max(1, sec // 60))
+
+
+def should_skip_now():
+    """예약 실행에서 밤이거나 오늘 이미 보냈으면 True."""
+    if not NIGHT_GUARD:
+        return False
+    now = datetime.datetime.now(KST)
+    if not (SEND_FROM_HOUR <= now.hour < SEND_UNTIL_HOUR):
+        log("KST {:%H:%M} — 밤 시간이라 보내지 않습니다. 낮 백업 예약이 대신 돕니다."
+            .format(now))
+        return True
+    try:
+        last = open(SENT_MARK, encoding="utf-8").read().strip()
+    except OSError:
+        last = ""
+    if last == str(now.date()):
+        log("오늘({}) 이미 보냈습니다 — 건너뜁니다.".format(last))
+        return True
+    return False
+
+
+def mark_sent():
+    try:
+        with open(SENT_MARK, "w", encoding="utf-8") as f:
+            f.write(str(today_kst()) + "\n")
+    except OSError as e:
+        log("발송 표시 실패:", e)
 
 
 # ─────────────────────────────────────────────
@@ -535,7 +580,7 @@ def build_message(active, news, notices, rows):
         "─────────────",
         "답장 예: -2 =5 +12 +21",
         "무응답이면 아무것도 바꾸지 않습니다.",
-        "({}분 대기)".format(max(1, WAIT_SECONDS // 60)),
+        "(답장 대기 {} — 그 안에 편한 때 보내세요)".format(fmt_wait(WAIT_SECONDS)),
     ]
     return "\n".join(lines)
 
@@ -630,6 +675,8 @@ def apply_reply(picks, active, news, notices):
 # ─────────────────────────────────────────────
 
 def main():
+    if should_skip_now():
+        return
     rows, cols = load_agenda()
     if not rows:
         log("현안 목록이 비어 있습니다.")
@@ -652,6 +699,7 @@ def main():
 
     baseline = latest_update_id()
     send_message(msg)
+    mark_sent()
 
     reply = wait_for_reply(baseline)
     if not reply:

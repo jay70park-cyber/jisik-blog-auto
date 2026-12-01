@@ -8,12 +8,14 @@ on:
     inputs:
       wait_seconds:
         description: '답장 대기 시간(초)'
-        default: '600'
+        default: '18000'
   schedule:
     # KST 아침을 UTC 로 쓰면 날짜가 하루 당겨진다(22:31 UTC = 다음날 07:31 KST).
     # 1·15일이라는 날짜를 지키려면 UTC 00:00~14:59 안에 있어야 한다.
     - cron: '31 0 1,15 * *'     # 09:31 KST — 1·15일
-
+    # 백업: 위 예약이 밀려 밤에 도착하면 스크립트가 건너뛴다(밤 시간 가드).
+    # 이 낮 예약이 대신 돈다. 이미 보냈으면 스크립트가 건너뛴다.
+    - cron: '31 3 1,15 * *'     # 12:31 KST
 concurrency:
   group: agenda-review
   cancel-in-progress: false
@@ -21,7 +23,7 @@ concurrency:
 jobs:
   review:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 350   # 답장 대기 5시간 + 여유 (호스팅 러너 한도 6시간)
 
     env:
       PYTHONIOENCODING: utf-8
@@ -30,7 +32,8 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      REVIEW_WAIT_SECONDS: ${{ github.event.inputs.wait_seconds || '600' }}
+      REVIEW_WAIT_SECONDS: ${{ github.event.inputs.wait_seconds || '18000' }}
+      REVIEW_NIGHT_GUARD: ${{ github.event_name == 'schedule' && '1' || '' }}
 
     steps:
       - uses: actions/checkout@v4
@@ -52,7 +55,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/local_agenda.csv
+          git add data/local_agenda.csv state/agenda_review_last.txt
           git diff --cached --quiet || git commit -m "현안 목록 갱신 [skip ci]"
           git pull --rebase origin main || true
           git push || true
