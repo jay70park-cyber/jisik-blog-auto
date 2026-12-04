@@ -56,7 +56,13 @@ jobs:
           TODAY=$(TZ=Asia/Seoul date +%F)
           LAST=$(cat state/last_run_date.txt 2>/dev/null || echo "")
           echo "오늘(KST): $TODAY / 마지막 실행: $LAST / 이벤트: ${{ github.event_name }}"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
+          DOW=$(TZ=Asia/Seoul date +%u)   # 1=월 … 4=목
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$DOW" != "1" ] && [ "$DOW" != "4" ]; then
+            # GitHub 예약은 하루 가까이 늦게 도착하기도 한다 (2026-12-04 금 07:07 KST에 수요일 UTC 예약이 도착해 A008 초안 생성).
+            # 예약 실행은 월·목(KST)에만 진행한다. 수동/cron-job.org(workflow_dispatch)는 예외.
+            echo "오늘은 월·목이 아니라(요일 $DOW) 늦게 도착한 예약으로 보고 건너뜁니다."
+            echo "should_run=false" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
             echo "오늘 이미 실행되어 건너뜁니다."
             echo "should_run=false" >> $GITHUB_OUTPUT
           else
