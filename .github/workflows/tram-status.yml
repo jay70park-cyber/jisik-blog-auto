@@ -20,6 +20,11 @@ env:
 permissions:
   contents: write
 
+# check-approval.yml 의 '일일 작업 깨우기'와 늦게 온 예약이 겹쳐도 한 번에 하나만 (같은 회차 두 번 알림 방지)
+concurrency:
+  group: tram-status
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -28,11 +33,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 2026-12-07: 밤에 도착한 예약은 건너뛴다. 아침에 check-approval.yml 이 대신 깨운다.
+      - name: 밤 가드
+        id: night
+        run: |
+          HOUR=$(TZ=Asia/Seoul date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$HOUR" -lt 7 ] || [ "$HOUR" -ge 22 ]; }; then
+            echo "밤(KST ${HOUR}시)에 도착한 예약이라 건너뜁니다."
+            echo "skip=true" >> $GITHUB_OUTPUT
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.night.outputs.skip != 'true'
         with:
           python-version: '3.11'
 
       - name: 수집
+        if: steps.night.outputs.skip != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -55,7 +72,7 @@ jobs:
           echo "변경 없음 — 읽기만 했습니다"
 
       - name: 커밋
-        if: ${{ github.event.inputs.probe != 'yes' }}
+        if: ${{ github.event.inputs.probe != 'yes' && steps.night.outputs.skip != 'true' }}
         run: |
           # 새로 만든 파일도 잡아야 하므로 untracked 를 빼지 않는다.
           if [ -z "$(git status --porcelain data/tram_status.csv)" ]; then

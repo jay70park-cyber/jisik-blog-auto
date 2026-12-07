@@ -48,6 +48,12 @@ jobs:
             d=$(basename "$f" | cut -c1-10)
             [[ "$d" < "$TODAY" || "$d" == "$TODAY" ]] && N=$((N+1))
           done
+          HOUR=$(TZ=Asia/Seoul date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$HOUR" -lt 7 ] || [ "$HOUR" -ge 22 ]; }; then
+            # 2026-12-07: 밤에 도착한 예약은 보내지 않는다. 아침에 check-approval.yml 이 대신 깨운다.
+            echo "밤(KST ${HOUR}시)에 도착한 예약이라 건너뜁니다 (보낼 원고 $N건은 아침에)."
+            N=0
+          fi
           echo "count=$N" >> "$GITHUB_OUTPUT"
           echo "오늘 $TODAY — 보낼 원고 $N건"
 

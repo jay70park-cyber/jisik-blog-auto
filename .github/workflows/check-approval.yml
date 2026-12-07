@@ -17,6 +17,11 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # actions: write — 아래 '일일 작업 깨우기'가 다른 워크플로를 workflow_dispatch 로 부른다.
+    # (GITHUB_TOKEN 이 일으킨 이벤트는 원래 새 실행을 만들지 않지만 workflow_dispatch 는 예외다)
+    permissions:
+      contents: write
+      actions: write
     env:
       PYTHONIOENCODING: utf-8
       LANG: C.UTF-8
@@ -28,7 +33,44 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        
+
+      # ── 일일 작업 깨우기 (2026-12-07 추가) ──
+      # GitHub schedule 예약이 12월 들어 5~23시간씩 늦게 와서 매일 알림(화성시 고시·트램·
+      # 발행일 원고)이 오후나 새벽에 왔다. 이 워크플로는 cron-job.org가 30분마다 제시간에
+      # 깨우므로, 여기서 정해진 시각이 지났는데 그날 실행이 없으면 대신 깨운다.
+      # 늦게 도착한 원래 예약은 각 워크플로의 가드(오늘 이미 실행·밤 시간·sent/ 이동)로 중복이 안 난다.
+      # 설치 단계가 멈춰도 깨우기는 되도록 맨 앞에 둔다. 실패해도 답장 확인은 계속한다.
+      - name: 일일 작업 깨우기 (예약 지연 대비)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          NOW_HM=$(TZ=Asia/Seoul date +%H%M)
+          TODAY=$(TZ=Asia/Seoul date +%F)
+          if [ "$NOW_HM" -ge 2100 ]; then echo "21시 이후(KST $NOW_HM) — 깨우지 않음"; exit 0; fi
+          wake() {   # $1 워크플로 파일, $2 KST 시각 HHMM
+            local wf=$1 slot=$2
+            if [ "$NOW_HM" -lt "$slot" ]; then echo "$wf: 아직 ${slot} 전"; return 0; fi
+            local since
+            since=$(TZ=UTC date -d "TZ=\"Asia/Seoul\" $TODAY ${slot:0:2}:${slot:2:2}" +%Y-%m-%dT%H:%M:%SZ)
+            local n
+            n=$(gh api "repos/$REPO/actions/workflows/$wf/runs?created=>=$since&per_page=1" --jq .total_count)
+            if [ "$n" -gt 0 ]; then echo "$wf: 오늘 ${slot} 이후 실행 ${n}건 — 그대로"; return 0; fi
+            echo "$wf: 오늘 ${slot} 이후 실행 없음 — 깨웁니다"
+            gh api -X POST "repos/$REPO/actions/workflows/$wf/dispatches" -f ref=main
+          }
+          wake collect-hscity.yml 0710
+          wake tram-status.yml 0820
+          # 발행일 원고는 오늘까지 날짜의 원고가 있을 때만 깨운다
+          DUE=0
+          for f in scheduled/*.md; do
+            [ -e "$f" ] || continue
+            d=$(basename "$f" | cut -c1-10)
+            if [[ "$d" < "$TODAY" || "$d" == "$TODAY" ]]; then DUE=1; fi
+          done
+          if [ "$DUE" = 1 ]; then wake send-scheduled-posts.yml 0840; else echo "send-scheduled-posts.yml: 보낼 원고 없음"; fi
+
       - name: Cache pip
         uses: actions/cache@v4
         with:

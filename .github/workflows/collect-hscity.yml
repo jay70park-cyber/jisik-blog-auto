@@ -41,8 +41,14 @@ jobs:
           TODAY=$(TZ=Asia/Seoul date +%F)
           LAST=$(cat state/last_hscity_run_date.txt 2>/dev/null || echo "")
           echo "오늘(KST): $TODAY / 마지막 실행: $LAST / 이벤트: ${{ github.event_name }}"
+          HOUR=$(TZ=Asia/Seoul date +%H)
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$LAST" = "$TODAY" ]; then
             echo "오늘 이미 실행되어 건너뜁니다."
+            echo "should_run=false" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event_name }}" = "schedule" ] && { [ "$HOUR" -lt 7 ] || [ "$HOUR" -ge 22 ]; }; then
+            # 2026-12-07: 예약이 몇 시간씩 늦어 새벽에 알림이 갔다. 밤에 도착한 예약은 건너뛰고
+            # 아침에 check-approval.yml 의 '일일 작업 깨우기'가 대신 돌린다.
+            echo "밤(KST ${HOUR}시)에 도착한 예약이라 건너뜁니다."
             echo "should_run=false" >> $GITHUB_OUTPUT
           else
             echo "should_run=true" >> $GITHUB_OUTPUT
