@@ -113,8 +113,13 @@ def should_skip_now():
         last = open(SENT_MARK, encoding="utf-8").read().strip()
     except OSError:
         last = ""
-    if last == str(now.date()):
-        log("오늘({}) 이미 보냈습니다 — 건너뜁니다.".format(last))
+    # 회차 = 가장 최근 1일 또는 15일. 2·3일, 16·17일 재시도 예약은
+    # 그 회차에 이미 보냈으면 건너뛴다. 날짜가 아니라 회차로 본다.
+    today = now.date()
+    cycle_start = today.replace(day=15 if today.day >= 15 else 1)
+    if last and last >= str(cycle_start):
+        log("이번 회차({})는 {}에 이미 보냈습니다 — 건너뜁니다."
+            .format(cycle_start, last))
         return True
     return False
 

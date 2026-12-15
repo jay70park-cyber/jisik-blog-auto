@@ -16,6 +16,11 @@ on:
     # 백업: 위 예약이 밀려 밤에 도착하면 스크립트가 건너뛴다(밤 시간 가드).
     # 이 낮 예약이 대신 돈다. 이미 보냈으면 스크립트가 건너뛴다.
     - cron: '31 3 1,15 * *'     # 12:31 KST
+    # 재시도: GitHub 예약은 몇 시간씩 밀려 밤에 도착하곤 한다(12/15분이 12/16 04:43 도착).
+    # 그러면 그 회차가 통째로 빠지므로 다음 이틀 낮에 다시 시도한다.
+    # 이번 회차(1일 또는 15일 이후)에 이미 보냈으면 스크립트가 건너뛴다.
+    - cron: '31 1 2,3,16,17 * *'   # 10:31 KST
+    - cron: '31 4 2,3,16,17 * *'   # 13:31 KST
 concurrency:
   group: agenda-review
   cancel-in-progress: false
@@ -41,6 +46,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
+      # 앞 실행이 답장을 기다리는 동안 다음 예약은 줄을 서는데, 체크아웃은
+      # 예약 시점 커밋이라 앞 실행이 남긴 발송 표시를 못 본다. 최신 표시만 가져온다.
+      - name: 최신 발송 표시 가져오기
+        run: |
+          git fetch -q --depth=1 origin main \
+            && git checkout -q FETCH_HEAD -- state/agenda_review_last.txt 2>/dev/null \
+            || echo "발송 표시 없음 (아직 한 번도 안 보냄)"
 
       - name: 변경 전 상태
         run: |
