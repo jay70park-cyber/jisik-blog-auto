@@ -1,0 +1,1985 @@
+{
+ "summary": {
+  "date": "2026-12-17",
+  "total_keywords": 24,
+  "briefing_o": 19,
+  "briefing_x": 5,
+  "x_keywords": [
+   "동탄지식산업센터임대",
+   "동탄지식산업센터매매",
+   "동탄 지식산업센터 추천",
+   "동탄지식산업센터시세",
+   "동탄 지식산업센터 공실"
+  ],
+  "o_keywords": [
+   "지식산업센터 임대할 때 확인할 것",
+   "지식산업센터 매매 주의사항",
+   "지식산업센터 고르는 법",
+   "지식산업센터 오피스텔 비교",
+   "지식산업센터 오피스텔 차이",
+   "지식산업센터 시세 확인 방법",
+   "지식산업센터 공실 이유",
+   "지식산업센터 입주 가능 업종",
+   "지식산업센터 입주 조건",
+   "동탄 지식산업센터 전용률",
+   "지식산업센터 전용률 뜻",
+   "지식산업센터 취득세",
+   "지식산업센터 취득세 감면 조건",
+   "지식산업센터 재산세",
+   "지식산업센터 대출 한도",
+   "지식산업센터 분양가 산정",
+   "동탄 트램",
+   "동탄 트램 개통 시기",
+   "GTX-A 동탄역"
+  ],
+  "source_type_counts": {
+   "네이버 블로그": 68,
+   "웹사이트": 10,
+   "공식사이트": 6,
+   "뉴스": 4,
+   "Q&A": 2,
+   "네이버 카페": 2,
+   "로톡 상담사례": 1,
+   "법령": 1,
+   "블로그(Tistory 등)": 1
+  },
+  "total_sources": 95,
+  "blog_count_analyzed": 51,
+  "blog_structure": {
+   "표": {
+    "count": 27,
+    "pct": 52.9
+   },
+   "질문형 소제목": {
+    "count": 23,
+    "pct": 45.1
+   },
+   "체크리스트": {
+    "count": 17,
+    "pct": 33.3
+   },
+   "FAQ": {
+    "count": 9,
+    "pct": 17.6
+   },
+   "핵심 요약 박스": {
+    "count": 7,
+    "pct": 13.7
+   },
+   "평균 글자수": 2904,
+   "최소 글자수": 932,
+   "최대 글자수": 8567,
+   "요소 개수 분포": {
+    "0": 12,
+    "1": 11,
+    "2": 16,
+    "3": 9,
+    "4": 2,
+    "5": 1
+   },
+   "표 있는 글 평균 표 개수": 4.0,
+   "표 있는 글 최대 표 개수": 17
+  },
+  "per_keyword_structure": {
+   "2": {
+    "keyword": "지식산업센터 임대할 때 확인할 것",
+    "n": 3,
+    "table": 1,
+    "q_head": 2,
+    "checklist": 0,
+    "faq": 2,
+    "summary": 0
+   },
+   "4": {
+    "keyword": "지식산업센터 매매 주의사항",
+    "n": 3,
+    "table": 1,
+    "q_head": 0,
+    "checklist": 2,
+    "faq": 0,
+    "summary": 0
+   },
+   "6": {
+    "keyword": "지식산업센터 고르는 법",
+    "n": 3,
+    "table": 2,
+    "q_head": 1,
+    "checklist": 3,
+    "faq": 0,
+    "summary": 1
+   },
+   "7": {
+    "keyword": "지식산업센터 오피스텔 비교",
+    "n": 3,
+    "table": 3,
+    "q_head": 2,
+    "checklist": 1,
+    "faq": 1,
+    "summary": 2
+   },
+   "8": {
+    "keyword": "지식산업센터 오피스텔 차이",
+    "n": 3,
+    "table": 0,
+    "q_head": 1,
+    "checklist": 0,
+    "faq": 1,
+    "summary": 0
+   },
+   "10": {
+    "keyword": "지식산업센터 시세 확인 방법",
+    "n": 3,
+    "table": 0,
+    "q_head": 0,
+    "checklist": 0,
+    "faq": 0,
+    "summary": 0
+   },
+   "12": {
+    "keyword": "지식산업센터 공실 이유",
+    "n": 3,
+    "table": 0,
+    "q_head": 2,
+    "checklist": 0,
+    "faq": 0,
+    "summary": 0
+   },
+   "13": {
+    "keyword": "지식산업센터 입주 가능 업종",
+    "n": 2,
+    "table": 1,
+    "q_head": 1,
+    "checklist": 0,
+    "faq": 0,
+    "summary": 1
+   },
+   "14": {
+    "keyword": "지식산업센터 입주 조건",
+    "n": 3,
+    "table": 2,
+    "q_head": 2,
+    "checklist": 2,
+    "faq": 1,
+    "summary": 0
+   },
+   "15": {
+    "keyword": "동탄 지식산업센터 전용률",
+    "n": 3,
+    "table": 3,
+    "q_head": 1,
+    "checklist": 1,
+    "faq": 0,
+    "summary": 0
+   },
+   "16": {
+    "keyword": "지식산업센터 전용률 뜻",
+    "n": 3,
+    "table": 1,
+    "q_head": 1,
+    "checklist": 0,
+    "faq": 0,
+    "summary": 0
+   },
+   "17": {
+    "keyword": "지식산업센터 취득세",
+    "n": 3,
+    "table": 2,
+    "q_head": 1,
+    "checklist": 0,
+    "faq": 0,
+    "summary": 0
+   },
+   "18": {
+    "keyword": "지식산업센터 취득세 감면 조건",
+    "n": 2,
+    "table": 1,
+    "q_head": 0,
+    "checklist": 2,
+    "faq": 0,
+    "summary": 1
+   },
+   "19": {
+    "keyword": "지식산업센터 재산세",
+    "n": 2,
+    "table": 1,
+    "q_head": 2,
+    "checklist": 2,
+    "faq": 1,
+    "summary": 0
+   },
+   "20": {
+    "keyword": "지식산업센터 대출 한도",
+    "n": 3,
+    "table": 3,
+    "q_head": 3,
+    "checklist": 2,
+    "faq": 1,
+    "summary": 0
+   },
+   "21": {
+    "keyword": "지식산업센터 분양가 산정",
+    "n": 1,
+    "table": 1,
+    "q_head": 1,
+    "checklist": 1,
+    "faq": 1,
+    "summary": 0
+   },
+   "22": {
+    "keyword": "동탄 트램",
+    "n": 3,
+    "table": 3,
+    "q_head": 0,
+    "checklist": 0,
+    "faq": 0,
+    "summary": 1
+   },
+   "23": {
+    "keyword": "동탄 트램 개통 시기",
+    "n": 2,
+    "table": 0,
+    "q_head": 2,
+    "checklist": 0,
+    "faq": 1,
+    "summary": 0
+   },
+   "24": {
+    "keyword": "GTX-A 동탄역",
+    "n": 3,
+    "table": 2,
+    "q_head": 1,
+    "checklist": 1,
+    "faq": 0,
+    "summary": 1
+   }
+  }
+ },
+ "results": [
+  {
+   "no": 1,
+   "keyword": "동탄지식산업센터임대",
+   "briefing": "X",
+   "source_types": "",
+   "blog_titles": [],
+   "memo": ""
+  },
+  {
+   "no": 2,
+   "keyword": "지식산업센터 임대할 때 확인할 것",
+   "briefing": "O",
+   "source_types": "블로그, 웹사이트(노택스)",
+   "sources": [
+    {
+     "type": "웹사이트(노택스)",
+     "title": "지식산업센터 임대 세금, 임대료 부가세·간주임대료·종소세 | 노택스",
+     "url": "https://nohtax.com/knowledge-industry-center-rental-tax/"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "아직늦지않았다",
+     "title": "지식산업센터 사무실 이전, 계약 전 확인해야 할 7가지",
+     "url": "https://m.blog.naver.com/jhs0294/224493399329"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": null,
+     "title": "가산디지털단지 지식산업센터 입주 가능 업종 확인법｜임대차 계약 전 반드시 확인할 6가지",
+     "url": "https://m.blog.naver.com/syparksh03/224463721106"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": null,
+     "title": "가산디지털단지 지식산업센터, 우리 회사도 입주할 수 있을까? 계약 전 확인해야 할 6가지",
+     "url": "https://m.blog.naver.com/syparksh03/224449878599"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 사무실 이전, 계약 전 확인해야 할 7가지",
+    "가산디지털단지 지식산업센터 입주 가능 업종 확인법｜임대차 계약 전 반드시 확인할 6가지",
+    "가산디지털단지 지식산업센터, 우리 회사도 입주할 수 있을까? 계약 전 확인해야 할 6가지"
+   ],
+   "memo": "인용 블로그 2개에 FAQ(자주 묻는 질문 Q1~)·질문형 소제목, 1개에 표·FAQ 포함. AI 브리핑은 4개 점검 항목+표(확인 항목/주요 점검 내용/확인처)."
+  },
+  {
+   "no": 3,
+   "keyword": "동탄지식산업센터매매",
+   "briefing": "X",
+   "source_types": "",
+   "blog_titles": [],
+   "memo": ""
+  },
+  {
+   "no": 4,
+   "keyword": "지식산업센터 매매 주의사항",
+   "briefing": "O",
+   "source_types": "블로그, 웹사이트(지산코리아), 로톡 상담사례",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "수원산단365부동산",
+     "title": "지식산업센터 매매 시 꼭 체크해야 할 필수사항 총정리",
+     "url": "https://m.blog.naver.com/eungjoo5/223800362291"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "억수르",
+     "title": "지식산업센터 매매 시 주의사항",
+     "url": "https://m.blog.naver.com/109199/223675073043"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "박카스",
+     "title": "지식산업센터 실사용 매수, 계약 전 돌아서야 할 위험 신호 체크리스트",
+     "url": "https://m.blog.naver.com/pjhseain/224373740480"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "주식회사 제이옥션",
+     "title": "서울 구로구 구로동 한화비즈메트로1차 지식산업센터 아파트형공장 법원 경매 유찰 매물 입찰 정보 서울특별시 ....",
+     "url": "https://m.blog.naver.com/phil1600/224248898389"
+    },
+    {
+     "type": "웹사이트(jisankorea.com)",
+     "author": "지산114",
+     "title": "수원 신동탄 빽다방 프랜차이즈 카페 창업 / [지식산업센터 삼성 배후 수요] 안정적 매출 입지 : 지산114 지식산업....",
+     "url": "https://www.jisankorea.com/direct/?idx=171726366&bmode=view"
+    },
+    {
+     "type": "로톡 상담사례",
+     "author": "로톡",
+     "title": "지식산업센터 미납 관리비 납부 시 주의사항 | 매매/소유권 등 상담사례",
+     "url": "https://www.lawtalk.co.kr/qna/593924"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "인천U1 지산왕언니",
+     "title": "지식산업센터 매매 시 10년 지나도 부가세 발생하는 이유 & 실무 안전장치 3가지!",
+     "url": "https://m.blog.naver.com/ji4an119/224364011945"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "지상사",
+     "title": "세금 때문에 손해 보지 마세요! 지식산업센터 매매 시 꼭 알아야 할 정보",
+     "url": "https://m.blog.naver.com/realtor_usc/223478135863"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "Cho",
+     "title": "지식산업센터 취득세 35% 감면 혜택, 모르면 억대 세금 폭탄 맞습니다",
+     "url": "https://m.blog.naver.com/nstartkkh/224352407209"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 매매 시 꼭 체크해야 할 필수사항 총정리",
+    "지식산업센터 매매 시 주의사항",
+    "지식산업센터 실사용 매수, 계약 전 돌아서야 할 위험 신호 체크리스트"
+   ],
+   "memo": "인용 블로그 1개에 '계약 전 위험 신호 체크리스트' 소제목+표 10개, 1개에 표·번호 항목 9개. AI 브리핑은 4개 소제목+불릿."
+  },
+  {
+   "no": 5,
+   "keyword": "동탄 지식산업센터 추천",
+   "briefing": "X",
+   "source_types": "",
+   "blog_titles": [],
+   "memo": ""
+  },
+  {
+   "no": 6,
+   "keyword": "지식산업센터 고르는 법",
+   "briefing": "O",
+   "source_types": "블로그, 뉴스(씨초포스트·부동산금융신문)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "뿌요",
+     "title": "지식산업센터란? 입주업종부터 장점과 단점, 분양·임대 시 주의사항까지",
+     "url": "https://m.blog.naver.com/imitationgucci/224418453723"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "부동산스쿨",
+     "title": "지식산업센터 사무실 고르는 법, 현장에서 확인할 7가지",
+     "url": "https://m.blog.naver.com/kcwlove12/224436917471"
+    },
+    {
+     "type": "웹사이트(씨초포스트 ssicho.com)",
+     "author": "ssicho.com",
+     "title": "가산동 부동산 전문가가 밝히는 알짜 지식산업센터 고르는 실전 비법 - 씨초포스트 SSICHO Post",
+     "url": "https://www.ssicho.com/news/519195"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "아낌없이주는 나무",
+     "title": "지식산업센터 투자 시 반드시 확인해야 할 10가지 체크리스트",
+     "url": "https://m.blog.naver.com/mesinggogo/223791528584"
+    },
+    {
+     "type": "뉴스(부동산금융신문 shift.or.kr)",
+     "author": "부동산금융신문",
+     "title": "가산동 부동산 전문가가 밝히는 알짜 지식산업센터 고르는 실전 비법",
+     "url": "https://www.shift.or.kr/news/519195"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터란? 입주업종부터 장점과 단점, 분양·임대 시 주의사항까지",
+    "지식산업센터 사무실 고르는 법, 현장에서 확인할 7가지",
+    "지식산업센터 투자 시 반드시 확인해야 할 10가지 체크리스트"
+   ],
+   "memo": "인용 블로그에 질문형 소제목(①~⑦), 표(최대 17개), '체크리스트' 구성. AI 브리핑은 3개 체크리스트형 소제목+불릿."
+  },
+  {
+   "no": 7,
+   "keyword": "지식산업센터 오피스텔 비교",
+   "briefing": "O",
+   "source_types": "블로그",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "사무실연구소",
+     "title": "지식산업센터 vs 오피스텔, 수익률 비교: 현명한 투자처를 찾아서",
+     "url": "https://m.blog.naver.com/tp5650/223911522304"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "김진욱 대표",
+     "title": "헷갈리는 부동산 4총사: 지식산업센터, 라이브오피스, 오피스텔, 생숙 차이점과 분양 면적 완전 정복",
+     "url": "https://m.blog.naver.com/from-the-rich/224111686224"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "고색산단 365부동산",
+     "title": "소액으로 시작하는 수익형 부동산 투자 가이드 - 오피스텔 vs 소형 상가 vs 지식산업센터 비교",
+     "url": "https://m.blog.naver.com/eungjoo5/224389750421"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "홈월드",
+     "title": "텅텅 빈 지식산업센터, 오피스텔로 바뀐다? 정부가 결국 규제 풀었다",
+     "url": "https://m.blog.naver.com/danania/224408403316"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 vs 오피스텔, 수익률 비교: 현명한 투자처를 찾아서",
+    "헷갈리는 부동산 4총사: 지식산업센터, 라이브오피스, 오피스텔, 생숙 차이점과 분양 면적 완전 정복",
+    "소액으로 시작하는 수익형 부동산 투자 가이드 - 오피스텔 vs 소형 상가 vs 지식산업센터 비교"
+   ],
+   "memo": "인용 블로그에 '💡 핵심 요약' 박스, [Q&A] FAQ, 체크리스트(✅), 표, 질문형 소제목. AI 브리핑은 '주요 특징 비교' 표(5항목)."
+  },
+  {
+   "no": 8,
+   "keyword": "지식산업센터 오피스텔 차이",
+   "briefing": "O",
+   "source_types": "블로그, 웹사이트(틸노트)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "MONETA",
+     "title": "지식산업센터 입주 업종 제한, 일반 오피스텔과의 세제 및 대출 차이",
+     "url": "https://m.blog.naver.com/sun40555/224502754789"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "마에스트로 김소장",
+     "title": "지식산업센터 오피스텔 오피스 차이점 완벽 비교 가이드",
+     "url": "https://m.blog.naver.com/dal_light/224425823314"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "센트럴비즈행복부동산",
+     "title": "지식산업센터 오피스텔 차이 세금 입주자격 9월 대책까지 정리",
+     "url": "https://m.blog.naver.com/sweetpoato1078/224459073880"
+    },
+    {
+     "type": "웹사이트(틸노트 tilnote.io)",
+     "author": "틸노트",
+     "title": "오피스텔보다 지식산업센터를 사야 하는 5가지 이유 및 투자 전략 - TILNOTE",
+     "url": "https://tilnote.io/pages/69479781cff6cd3927eb3a7b"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 입주 업종 제한, 일반 오피스텔과의 세제 및 대출 차이",
+    "지식산업센터 오피스텔 오피스 차이점 완벽 비교 가이드",
+    "지식산업센터 오피스텔 차이 세금 입주자격 9월 대책까지 정리"
+   ],
+   "memo": "인용 블로그 1개에 Q&A형 FAQ·질문형 소제목 8개, 나머지 2개는 서술형. AI 브리핑은 '요약 비교' 표(4항목)."
+  },
+  {
+   "no": 9,
+   "keyword": "동탄지식산업센터시세",
+   "briefing": "X",
+   "source_types": "",
+   "blog_titles": [],
+   "memo": ""
+  },
+  {
+   "no": 10,
+   "keyword": "지식산업센터 시세 확인 방법",
+   "briefing": "O",
+   "source_types": "블로그, Q&A(아하)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "지산남소장",
+     "title": "지식산업센터 실거래가 이렇게 확인하세요! 쉽게 조회하는 방법 3가지",
+     "url": "https://m.blog.naver.com/nsm0601/223712643890"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "스타공인중개사사무소",
+     "title": "지식산업센터 실거래가 간편 확인 방법 정보 놓치지 마세요!",
+     "url": "https://m.blog.naver.com/staru1/223264747280"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "리얼터SON",
+     "title": "지식산업센터(공장/창고) 실거래가 조회하는법",
+     "url": "https://m.blog.naver.com/ssje8833/222976777973"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "잇슈송",
+     "title": "부동산실거래가 조회 방법과 신고 의무 및 경기도 시세 차이",
+     "url": "https://m.blog.naver.com/uploaddata/224409271273"
+    },
+    {
+     "type": "지식Q&A(아하 a-ha.io)",
+     "author": "www.a-ha.io",
+     "title": "지식산업센터의 매매가격은 어디서 확인이 가능한가요? | 궁금할 땐, 아하!",
+     "url": "https://www.a-ha.io/questions/4b5d86ea758f7567a12598cfd6c606da"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "정보 IT",
+     "title": "지식산업센터 공장 사무실 실거래가 조회 방법, 매매가 확인할 때 꼭 봐야 할 사이트 정리",
+     "url": "https://m.blog.naver.com/factorybiz/224323638480"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 실거래가 이렇게 확인하세요! 쉽게 조회하는 방법 3가지",
+    "지식산업센터 실거래가 간편 확인 방법 정보 놓치지 마세요!",
+    "지식산업센터(공장/창고) 실거래가 조회하는법"
+   ],
+   "memo": "인용 블로그 3개 모두 표·FAQ·체크리스트 없이 서술형 목록. AI 브리핑은 '주요 조회 방법'·'주의사항' 불릿 2개."
+  },
+  {
+   "no": 11,
+   "keyword": "동탄 지식산업센터 공실",
+   "briefing": "X",
+   "source_types": "",
+   "blog_titles": [],
+   "memo": ""
+  },
+  {
+   "no": 12,
+   "keyword": "지식산업센터 공실 이유",
+   "briefing": "O",
+   "source_types": "블로그, 웹사이트(고방)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "SMART창",
+     "title": "언제까지 미운오리새끼일까?지식산업센터의 규제완화 미분양과 공실율 해소대책 안을 본다",
+     "url": "https://m.blog.naver.com/bonuskoo/224408157917"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "부동산중개법인 온",
+     "title": "2026년 지식산업센터 최대 이슈, 공실 증가와 오피스텔 전환 가능성",
+     "url": "https://m.blog.naver.com/onbusiness_/224320585368"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "그리움",
+     "title": "지식산업센터, ‘애물단지’로 전락한 이유와 심각한 공실 현황",
+     "url": "https://m.blog.naver.com/sooheenam/223958476341"
+    },
+    {
+     "type": "웹사이트(gobang.kr)",
+     "author": "고방",
+     "title": "빈 사무실이 내가 살 집으로 바뀐다! 주거전환 정책 추진 배경, 영향은? - 1인가구를 위한 주거 플랫폼, 고방",
+     "url": "https://gobang.kr/youth-contents/7713"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "법무법인 정의",
+     "title": "공실률이 높아지는 지식산업센터, 투자자가 주의해야 할 점은?",
+     "url": "https://m.blog.naver.com/lawjk3877/223348226445"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "승지디앤엠",
+     "title": "지식산업센터 공급과잉? 데이터로 보면 보이는 ‘옥석 가리기’ 기준",
+     "url": "https://m.blog.naver.com/isokrates/224216927949"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "승지디앤엠",
+     "title": "지식산업센터 투자전망 2026, 공급 과잉일까 기회일까? 수익률 기준으로 다시 본 시장 분석",
+     "url": "https://m.blog.naver.com/isokrates/224203489531"
+    }
+   ],
+   "blog_titles": [
+    "언제까지 미운오리새끼일까?지식산업센터의 규제완화 미분양과 공실율 해소대책 안을 본다",
+    "2026년 지식산업센터 최대 이슈, 공실 증가와 오피스텔 전환 가능성",
+    "지식산업센터, ‘애물단지’로 전락한 이유와 심각한 공실 현황"
+   ],
+   "memo": "인용 블로그 2개에 질문형 소제목 사용, 표·FAQ는 없음. AI 브리핑은 '주요 공실 원인'·'입지 및 환경 요인' 불릿."
+  },
+  {
+   "no": 13,
+   "keyword": "지식산업센터 입주 가능 업종",
+   "briefing": "O",
+   "source_types": "공식사이트(구리시청), 블로그",
+   "sources": [
+    {
+     "type": "공식사이트(구리시청)",
+     "author": "구리시청",
+     "title": "분야별 정보 > 기업 > 지식산업센터 > 지식산업센터 입주자격",
+     "url": "https://www.guri.go.kr/www/contents.do?key=5273"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "영등포 차실장",
+     "title": "지식산업센터 입주 가능 업종｜제조·지식·정보통신·벤처부터 지원시설까지, 계약 전 업종 확인법｜영등포 반도 아이비밸리 부동산",
+     "url": "https://m.blog.naver.com/nuguranam/224508466395"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "나감자",
+     "title": "향동 지식산업센터 입주 가능 업종, 계약 전 확인할 5가지~!!/ 향동 테라탑부동산, SL행정사",
+     "url": "https://m.blog.naver.com/golflotto/224513349012"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "부동산중개법인 온",
+     "title": "[지식산업센터 입주 가이드] 우리 회사도 들어갈 수 있을까? 제한 업종 및 확인법 총정리",
+     "url": "https://m.blog.naver.com/onbusiness_/224449793417"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 입주 가능 업종｜제조·지식·정보통신·벤처부터 지원시설까지, 계약 전 업종 확인법｜영등포 반도 아이비밸리 부동산",
+    "향동 지식산업센터 입주 가능 업종, 계약 전 확인할 5가지~!!/ 향동 테라탑부동산, SL행정사",
+    "[지식산업센터 입주 가이드] 우리 회사도 들어갈 수 있을까? 제한 업종 및 확인법 총정리"
+   ],
+   "memo": "인용 블로그에 표(최대 4개), '📌 핵심 요약' 박스, 체크리스트(✅), 질문형 소제목. AI 브리핑은 3개 소제목+불릿, 구리시청 공식 인용."
+  },
+  {
+   "no": 14,
+   "keyword": "지식산업센터 입주 조건",
+   "briefing": "O",
+   "source_types": "공식사이트(성동구청·하남시청), 웹사이트(피엘 행정사), 블로그",
+   "sources": [
+    {
+     "type": "공식사이트(성동구청)",
+     "author": "성동구청",
+     "title": "지식산업센터 안내 - 도시경제 - 분야별정보 - 성동구 - 평생 살고 싶은 도시 성동",
+     "url": "https://www.sd.go.kr/main/contents.do?key=4000"
+    },
+    {
+     "type": "공식사이트(하남시청)",
+     "author": "하남시청",
+     "title": "지식산업센터 입주자격",
+     "url": "https://www.hanam.go.kr/sotong/contents.do?key=12498"
+    },
+    {
+     "type": "웹사이트(피엘 행정사사무소 fiel.kr)",
+     "author": "피엘 행정사사무소",
+     "title": "제조업 지식산업센터 입주, 공장등록까지 한눈에 정리",
+     "url": "https://fiel.kr/permit/factory-permit/knowledge-industry-center-move-in/"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "영등포 차실장",
+     "title": "지식산업센터 입주 가능 업종｜제조·지식·정보통신·벤처부터 지원시설까지, 계약 전 업종 확인법｜영등포 반도 아이비밸리 부동산",
+     "url": "https://m.blog.naver.com/nuguranam/224508466395"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": null,
+     "title": "지식 산업센터 입주조건 총정리",
+     "url": "https://m.blog.naver.com/choi_mh_factory/224417900235"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "재테크 가이드",
+     "title": "지식산업센터 공실률 43.5%, 정부 대책 이후 지금 들어가도 될까? 뜻부터 판단 기준까지 총정리",
+     "url": "https://m.blog.naver.com/yina0143/224505589354"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 입주 가능 업종｜제조·지식·정보통신·벤처부터 지원시설까지, 계약 전 업종 확인법｜영등포 반도 아이비밸리 부동산",
+    "지식 산업센터 입주조건 총정리",
+    "지식산업센터 공실률 43.5%, 정부 대책 이후 지금 들어가도 될까? 뜻부터 판단 기준까지 총정리"
+   ],
+   "memo": "인용 블로그 1개에 FAQ(자주 묻는 질문 Q1~Q3)·표·체크리스트(✔), 1개에 표·체크리스트(✅). AI 브리핑은 2개 소제목+불릿."
+  },
+  {
+   "no": 15,
+   "keyword": "동탄 지식산업센터 전용률",
+   "briefing": "O",
+   "source_types": "블로그, 뉴스(한국미디어뉴스통신)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "박카스",
+     "title": "동탄 지식산업센터 전용률, 계약 전 확인할 3가지",
+     "url": "https://m.blog.naver.com/pjhseain/224446369068"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "박카스",
+     "title": "동탄 지식산업센터 임대시세, 전용면적 단가로 직접 비교하는 법",
+     "url": "https://m.blog.naver.com/pjhseain/224461928604"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "한기리",
+     "title": "동탄 지식산업센터 급매 1억 4,000만원 (고층, 동탄역 주변, 즉시입주)",
+     "url": "https://m.blog.naver.com/tungka/224385680386"
+    },
+    {
+     "type": "뉴스(한국미디어뉴스통신)",
+     "author": "한국미디어뉴스통신",
+     "title": "실리콘앨리시티부동산 “동탄 지식산업센터 매매, 업종·전용률·대출 구조 점검이 관건”",
+     "url": "https://www.kmunews.co.kr/news/articleView.html?idxno=291862"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "공장전문비전부동산",
+     "title": "전용 52, 가성비 좋은 동탄역 더퍼스트타워 지식산업센터 임대",
+     "url": "https://m.blog.naver.com/kiup6000/224480757778"
+    }
+   ],
+   "blog_titles": [
+    "동탄 지식산업센터 전용률, 계약 전 확인할 3가지",
+    "동탄 지식산업센터 임대시세, 전용면적 단가로 직접 비교하는 법",
+    "동탄 지식산업센터 급매 1억 4,000만원 (고층, 동탄역 주변, 즉시입주)"
+   ],
+   "memo": "인용 블로그 전편에 표 다수(최대 13개), 1개에 '계약 전 확인 체크리스트' 소제목. AI 브리핑은 '유의사항'·'면적 사례' 2개 소제목+불릿."
+  },
+  {
+   "no": 16,
+   "keyword": "지식산업센터 전용률 뜻",
+   "briefing": "O",
+   "source_types": "블로그, 웹사이트(PLACEQ)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "분양덕",
+     "title": "전용면적 공용면적 계약면적 차이, 전용률 뜻 (사무실·지식산업센터 평수 보는 법)",
+     "url": "https://m.blog.naver.com/sozzang119/224510024594"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "지식산업센터",
+     "title": "지식산업센터 전용률이 다른 이유, 낮으면 무조건 불리할까요?",
+     "url": "https://m.blog.naver.com/it-tower/224488076591"
+    },
+    {
+     "type": "웹사이트(placeq.kr)",
+     "author": "PLACEQ",
+     "title": "지식산업센터 전용률, 왜 이렇게 낮을까? | PLACEQ",
+     "url": "https://placeq.kr/guide/exclusive-area-ratio/"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "마군의 경제 저널",
+     "title": "지식산업센터 전용률 이해, 실제 사용면적 확인",
+     "url": "https://m.blog.naver.com/developer137/224291426196"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "부동산중개법인 온",
+     "title": "지식산업센터 용어정리 (생각공장 구로 대형 임대, 전매특가)",
+     "url": "https://m.blog.naver.com/onbusiness_/224432666456"
+    }
+   ],
+   "blog_titles": [
+    "전용면적 공용면적 계약면적 차이, 전용률 뜻 (사무실·지식산업센터 평수 보는 법)",
+    "지식산업센터 전용률이 다른 이유, 낮으면 무조건 불리할까요?",
+    "지식산업센터 전용률 이해, 실제 사용면적 확인"
+   ],
+   "memo": "인용 블로그 1개에 질문형 소제목 5개·표 2개, 나머지는 서술형. AI 브리핑은 '면적 용어 비교' 표(계산식 포함)."
+  },
+  {
+   "no": 17,
+   "keyword": "지식산업센터 취득세",
+   "briefing": "O",
+   "source_types": "블로그, 웹사이트(홈프라이스허브)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "행복한부동산",
+     "title": "[부동산 세법] 2026년 지식산업센터 취득세·재산세 35% 감면 조건과 추징 주의사항 총정리",
+     "url": "https://m.blog.naver.com/newhongsj/224515664529"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "부동산중개법인 온",
+     "title": "취득세 절세 방법과 35% 감면 조건",
+     "url": "https://m.blog.naver.com/onbusiness_/224425587831"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "분당이웃",
+     "title": "지식산업센터 취득세 감면 또는 추징 조건",
+     "url": "https://m.blog.naver.com/lsmnmh25/224351066630"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "지식산업센터",
+     "title": "지식산업센터 취득세 35% 감면, 4년 안에 임대하면 추징될까?",
+     "url": "https://m.blog.naver.com/it-tower/224462499071"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "부동산중개법인 온",
+     "title": "지식산업센터 취득세 감면 신청, 어렵지 않습니다! 실제 절차 총정리",
+     "url": "https://m.blog.naver.com/onbusiness_/224439929405"
+    },
+    {
+     "type": "웹사이트(homepricehub.com)",
+     "author": "홈프라이스허브",
+     "title": "지식산업센터 투자 수익률 분석 및 취득세 감면 조건 총정리",
+     "url": "https://homepricehub.com/지식산업센터-취득세/"
+    }
+   ],
+   "blog_titles": [
+    "[부동산 세법] 2026년 지식산업센터 취득세·재산세 35% 감면 조건과 추징 주의사항 총정리",
+    "취득세 절세 방법과 35% 감면 조건",
+    "지식산업센터 취득세 35% 감면, 4년 안에 임대하면 추징될까?"
+   ],
+   "memo": "인용 블로그 1개에 질문형 소제목 3개·표, 1개에 표 포함. AI 브리핑은 4개 소제목+불릿."
+  },
+  {
+   "no": 18,
+   "keyword": "지식산업센터 취득세 감면 조건",
+   "briefing": "O",
+   "source_types": "공식사이트(금천구청), 웹사이트(시세.com), 블로그",
+   "sources": [
+    {
+     "type": "공식사이트(금천구청)",
+     "author": "금천구청",
+     "title": "지식산업센터 최초 분양 입주자 감면",
+     "url": "https://www.geumcheon.go.kr/portal/contents.do?key=2202"
+    },
+    {
+     "type": "웹사이트(시세.com)",
+     "author": "시세.com",
+     "title": "지식산업센터 입주 자격·취득세 감면 총정리",
+     "url": "https://www.xn--vj4b13a.com/real-estate/knowledge-industry-center-rental/"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "정보통",
+     "title": "지식산업센터 취득세 신고 및 감면 필요서류 총정리｜놓치면 감면 못 받습니다",
+     "url": "https://m.blog.naver.com/officegasan77/224225398249"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "Cho",
+     "title": "지식산업센터 취득세 35% 감면 혜택, 모르면 억대 세금 폭탄 맞습니다",
+     "url": "https://m.blog.naver.com/nstartkkh/224352407209"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 취득세 신고 및 감면 필요서류 총정리｜놓치면 감면 못 받습니다",
+    "지식산업센터 취득세 35% 감면 혜택, 모르면 억대 세금 폭탄 맞습니다"
+   ],
+   "memo": "인용 블로그 1개에 '📌 한 줄 핵심 정리' 박스·체크리스트(✅), 1개에 표 4개·체크리스트. AI 브리핑은 3개 소제목+불릿, 금천구청 공식 인용."
+  },
+  {
+   "no": 19,
+   "keyword": "지식산업센터 재산세",
+   "briefing": "O",
+   "source_types": "블로그, Q&A(비즈넵 세나), 법령(택스캔버스)",
+   "sources": [
+    {
+     "type": "Q&A(비즈넵 세나 ai.bznav.com)",
+     "author": "비즈넵 세나",
+     "title": "분양받은 지식산업센터에 대해서 토지세도 별도로 신고해야 하나요?",
+     "url": "https://ai.bznav.com/contents/2844847"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "정재경 대표세무사",
+     "title": "지식산업센터 세금혜택, 취득세·재산세 35% 감면과 부가세 환급",
+     "url": "https://m.blog.naver.com/lovegreenjelly/224448576116"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "자부클래스",
+     "title": "지식산업센터 취득세 감면 추징, 일부만 임대해도 세금 토해냅니다",
+     "url": "https://m.blog.naver.com/rcntk/224466127993"
+    },
+    {
+     "type": "법령 사이트(택스캔버스)",
+     "author": "택스캔버스",
+     "title": "지방세특례제한법 제58조의2(지식산업센터 등에 대한 감면)",
+     "url": "https://www.taxcanvas.kr/core/law/0111782026060221738/history/2026-06-02/articles/0058021"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 세금혜택, 취득세·재산세 35% 감면과 부가세 환급",
+    "지식산업센터 취득세 감면 추징, 일부만 임대해도 세금 토해냅니다"
+   ],
+   "memo": "인용 블로그 2개 모두 체크리스트(✅)·질문형 소제목, 1개는 FAQ(자주 묻는 질문)·표 4개. AI 브리핑은 2개 소제목+불릿."
+  },
+  {
+   "no": 20,
+   "keyword": "지식산업센터 대출 한도",
+   "briefing": "O",
+   "source_types": "블로그, 공식사이트(은행: KB국민은행·우리은행)",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "가산디지털단지부동산",
+     "title": "지식산업센터 대출 한도와 금리 조건 및 정책자금 활용 법",
+     "url": "https://m.blog.naver.com/cutieyang3/224469409454"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "멀티버스 multiverse",
+     "title": "지식산업센터 실입주 업종 코드(제조·IT·지식기반) vs 임대사업자 취득세 감면 추징 및 대출 한도 비교",
+     "url": "https://m.blog.naver.com/mongsignari/224490186359"
+    },
+    {
+     "type": "공식사이트(은행: KB국민은행)",
+     "author": "KB국민은행",
+     "title": "신용대출 ( 개인뱅킹 | 금융상품 | 대출 | 대출상품/신청 | 신용대출 )",
+     "url": "https://obank.kbstar.com/quics?page=C103429&cc=b104363:b104516&prcode=LN25001295"
+    },
+    {
+     "type": "공식사이트(은행: 우리은행)",
+     "author": "우리은행",
+     "title": "우리 프리미엄 비즈센터론",
+     "url": "https://spot.wooribank.com/pot/Dream?withyou=POLON0052&cc=c010528:c010531;c012425:c012399&PRD_CD=P020006396"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "감사씨",
+     "title": "“요즘 지식산업센터 대출 40~50%밖에 안 나온다는데, 우리 법인은 실제 얼마까지 가능할까?”",
+     "url": "https://m.blog.naver.com/mrthanks2/224498062395"
+    }
+   ],
+   "blog_titles": [
+    "지식산업센터 대출 한도와 금리 조건 및 정책자금 활용 법",
+    "지식산업센터 실입주 업종 코드(제조·IT·지식기반) vs 임대사업자 취득세 감면 추징 및 대출 한도 비교",
+    "“요즘 지식산업센터 대출 40~50%밖에 안 나온다는데, 우리 법인은 실제 얼마까지 가능할까?”"
+   ],
+   "memo": "인용 블로그 3개 모두 표·체크리스트, 1개는 예외조건 Q&A FAQ, 다수 질문형 소제목. AI 브리핑은 'LTV 기준'·'한도 결정 영향 요소' 불릿."
+  },
+  {
+   "no": 21,
+   "keyword": "지식산업센터 분양가 산정",
+   "briefing": "O",
+   "source_types": "뉴스(CBC뉴스·컨슈머포스트), 웹사이트(파파공인중개사사무소), 블로그(금융 참 쉬운 이야기)",
+   "sources": [
+    {
+     "type": "뉴스(CBC뉴스)",
+     "author": "CBC뉴스",
+     "title": "지식산업센터 분양가, 계약서에 도장 찍기 전 반드시 확인해야 할 것들",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=603965"
+    },
+    {
+     "type": "웹사이트(파파공인중개사사무소)",
+     "author": "파파공인중개사사무소",
+     "title": "마곡 지식산업센터 평당가 | 분양가·매매가 비교 기준",
+     "url": "https://www.papamagok.com/magok-knowledge-center-pyeong-price"
+    },
+    {
+     "type": "블로그(금융 참 쉬운 이야기)",
+     "author": "금융 참 쉬운 이야기",
+     "title": "2026 지식산업센터 매입대출: 분양가 80% 연 2.2% 저리로 내 사옥 만드는 정부 정책자금 활용법",
+     "url": "https://finance.moneyrecipe.blog/knowledge-industry-center-purchase-loan-guide/"
+    },
+    {
+     "type": "뉴스(컨슈머포스트)",
+     "author": "컨슈머포스트",
+     "title": "[소비자관심뉴스] 지식산업센터에서 토지매입비 법률위반",
+     "url": "https://www.consumerpost.co.kr/news/articleView.html?idxno=407084"
+    }
+   ],
+   "blog_titles": [
+    "2026 지식산업센터 매입대출: 분양가 80% 연 2.2% 저리로 내 사옥 만드는 정부 정책자금 활용법"
+   ],
+   "memo": "인용 블로그(Tistory) 1개에 Q&A FAQ·체크리스트·표·질문형 소제목. 그 외 출처는 뉴스 2·웹사이트 1."
+  },
+  {
+   "no": 22,
+   "keyword": "동탄 트램",
+   "briefing": "O",
+   "source_types": "블로그, 카페",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "동탄산단스타",
+     "title": "<동탄트램> 친환경 교통의 혁신 '동탄트램' 주요 노선도 및 사업 추진 현황 총정리",
+     "url": "https://m.blog.naver.com/hilee_star/224465665159"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "vty4989",
+     "title": "[국토저널] 화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최... 2027년 하반기 본공사 착공 목표",
+     "url": "https://m.blog.naver.com/vty4989/224518487109"
+    },
+    {
+     "type": "네이버 카페",
+     "author": "오카이도",
+     "title": "동탄 트램 노선도 역 위치, 정거장, 우선시공, 완공 속도 예정 정보",
+     "url": "https://m.cafe.naver.com/ffsfffffsl1l1iie2o05/68302"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "호빗",
+     "title": "동탄트램 노선도 및 개통시기 총정리 (우선시공분 착수부터 2031년 목표까지)",
+     "url": "https://m.blog.naver.com/kds6305/224496392345"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "내일은 구매왕",
+     "title": "동탄 트램 최신 현황｜2026년 11월 우선시공분 착수, 본공사 및 개통 일정 총정리",
+     "url": "https://m.blog.naver.com/yjealous/224475786285"
+    },
+    {
+     "type": "네이버 카페",
+     "author": "Diotima",
+     "title": "동탄 트램 최신 업데이트 (2026.10.30) 우선시공분 수의 계약 체결",
+     "url": "https://m.cafe.naver.com/ehdxks2/829150"
+    }
+   ],
+   "blog_titles": [
+    "<동탄트램> 친환경 교통의 혁신 '동탄트램' 주요 노선도 및 사업 추진 현황 총정리",
+    "[국토저널] 화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최... 2027년 하반기 본공사 착공 목표",
+    "동탄트램 노선도 및 개통시기 총정리 (우선시공분 착수부터 2031년 목표까지)"
+   ],
+   "memo": "인용 블로그 3개 모두 표(1~3개) 포함, 1개에 '한눈에 보기' 요약 도입. 출처에 네이버 카페 2건 포함."
+  },
+  {
+   "no": 23,
+   "keyword": "동탄 트램 개통 시기",
+   "briefing": "O",
+   "source_types": "블로그",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "펜트빌 카운티",
+     "title": "동탄트램 개통 언제? 위례 트램도 연기됐는데, 동탄은 2031년 말 목표 지금 어디까지",
+     "url": "https://m.blog.naver.com/estate05/224514395196"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "고산동리드",
+     "title": "동탄 트램 개통 언제? 2026년 10월 첫 삽, 2031년 12월 목표까지 남은 단계",
+     "url": "https://m.blog.naver.com/sudogwonnote/224505911453"
+    }
+   ],
+   "blog_titles": [
+    "동탄트램 개통 언제? 위례 트램도 연기됐는데, 동탄은 2031년 말 목표 지금 어디까지",
+    "동탄 트램 개통 언제? 2026년 10월 첫 삽, 2031년 12월 목표까지 남은 단계"
+   ],
+   "memo": "인용 블로그 2개 모두 질문형 소제목, 1개는 Q&A(FAQ) 구성. AI 브리핑은 '개통 목표 변화 과정' 표 포함."
+  },
+  {
+   "no": 24,
+   "keyword": "GTX-A 동탄역",
+   "briefing": "O",
+   "source_types": "블로그",
+   "sources": [
+    {
+     "type": "네이버 블로그",
+     "author": "우야 Yoooya",
+     "title": "동탄역 KTX GTX 시간표 노선 주차장 위치 기차 타는 방법은?",
+     "url": "https://m.blog.naver.com/sag0023/224514204168"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "ref",
+     "title": "GTX-A 총정리 ④ 성남·구성·동탄역 공사 현황과 주변 아파트",
+     "url": "https://m.blog.naver.com/refreshyun/224515727423"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "경제토대왕",
+     "title": "GTX-A 노선도 요금 개통 현황, 동탄에서 수서역까지 몇 분 걸릴까?",
+     "url": "https://m.blog.naver.com/dysaghwls/224469641038"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "표사원",
+     "title": "GTX-A 노선 총정리 - 전 구간 개통시 동탄역에서 삼성역·서울역·일산까지 소요 시간",
+     "url": "https://m.blog.naver.com/financialwellness/224501790956"
+    },
+    {
+     "type": "네이버 블로그",
+     "author": "트래블광",
+     "title": "수서역 GTX-A 노선 시간표 요금 총정리",
+     "url": "https://m.blog.naver.com/ggm0724/224505863846"
+    }
+   ],
+   "blog_titles": [
+    "동탄역 KTX GTX 시간표 노선 주차장 위치 기차 타는 방법은?",
+    "GTX-A 총정리 ④ 성남·구성·동탄역 공사 현황과 주변 아파트",
+    "GTX-A 노선도 요금 개통 현황, 동탄에서 수서역까지 몇 분 걸릴까?"
+   ],
+   "memo": "인용 블로그에 표(최대 14개), 체크리스트(✅), '한눈에 보기' 요약 사용. AI 브리핑은 'GTX-A 남부 구간 주요 역' 소제목 4개."
+  }
+ ],
+ "blog_analysis": {
+  "https://m.blog.naver.com/jhs0294/224493399329": {
+   "no": 2,
+   "title": "지식산업센터 사무실 이전, 계약 전 확인해야 할 7가지",
+   "len": 1662,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 1,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/syparksh03/224463721106": {
+   "no": 2,
+   "title": "가산디지털단지 지식산업센터 입주 가능 업종 확인법｜임대차 계약 전 반드시 확인할 6가지",
+   "len": 2594,
+   "table": false,
+   "faq": true,
+   "checklist": false,
+   "summary": false,
+   "q_head": 4,
+   "q_samples": [
+    "1. 지식산업센터는 어떤 업종이 입주할 수 있을까요?",
+    "Q1. 지식산업센터에는 일반 사무실을 운영하는 기업도 입주할 수 있나요?",
+    "Q2. 기존 임차인이 사용하던 호실이면 그대로 입주해도 되나요?",
+    "Q3. 임대차계약을 체결한 뒤 입주 가능 여부를 확인해도 될까요?"
+   ],
+   "num_head": 6,
+   "qmark": 4,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/syparksh03/224449878599": {
+   "no": 2,
+   "title": "가산디지털단지 지식산업센터, 우리 회사도 입주할 수 있을까? 계약 전 확인해야 할 6가지",
+   "len": 2761,
+   "table": true,
+   "faq": true,
+   "checklist": false,
+   "summary": false,
+   "q_head": 6,
+   "q_samples": [
+    "1. 지식산업센터는 모든 업종이 입주할 수 있을까요?",
+    "4. 임차인을 찾는 소유자라면 무엇을 준비해야 할까요?",
+    "Q. 지식산업센터에 일반 사무실처럼 사용할 수 있는 호실이 있나요?",
+    "Q. 사업자등록만 하면 바로 입주할 수 있나요?"
+   ],
+   "num_head": 12,
+   "qmark": 7,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/eungjoo5/223800362291": {
+   "no": 4,
+   "title": "지식산업센터 매매 시 꼭 체크해야 할 필수사항 총정리",
+   "len": 3783,
+   "table": false,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 9,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/109199/223675073043": {
+   "no": 4,
+   "title": "지식산업센터 매매 시 주의사항",
+   "len": 2925,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/pjhseain/224373740480": {
+   "no": 4,
+   "title": "지식산업센터 실사용 매수, 계약 전 돌아서야 할 위험 신호 체크리스트",
+   "len": 3093,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 3,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 10
+  },
+  "https://m.blog.naver.com/imitationgucci/224418453723": {
+   "no": 6,
+   "title": "지식산업센터란? 입주업종부터 장점과 단점, 분양·임대 시 주의사항까지",
+   "len": 3616,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": true,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 13,
+   "qmark": 5,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/kcwlove12/224436917471": {
+   "no": 6,
+   "title": "지식산업센터 사무실 고르는 법, 현장에서 확인할 7가지",
+   "len": 4098,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 8,
+   "q_samples": [
+    "① 이 호실의 법적 용도는 무엇인가요?",
+    "② 실제로 쓰는 면적은 얼마인가요?",
+    "③ 층고와 바닥 하중은 우리 장비를 감당하나요?",
+    "④ 우리 차가 들어가고, 주차는 충분한가요?"
+   ],
+   "num_head": 10,
+   "qmark": 19,
+   "checks": 0,
+   "table_html": 17
+  },
+  "https://m.blog.naver.com/mesinggogo/223791528584": {
+   "no": 6,
+   "title": "지식산업센터 투자 시 반드시 확인해야 할 10가지 체크리스트",
+   "len": 3194,
+   "table": false,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 3,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/tp5650/223911522304": {
+   "no": 7,
+   "title": "지식산업센터 vs 오피스텔, 수익률 비교: 현명한 투자처를 찾아서",
+   "len": 2190,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 2,
+   "q_samples": [
+    "지식산업센터 vs 오피스텔, 무엇이 다를까요?",
+    "수익률 비교: 어떤 곳이 더 유리할까요?"
+   ],
+   "num_head": 0,
+   "qmark": 5,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/from-the-rich/224111686224": {
+   "no": 7,
+   "title": "헷갈리는 부동산 4총사: 지식산업센터, 라이브오피스, 오피스텔, 생숙 차이점과 분양 면적 완전 정복",
+   "len": 2977,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": true,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 3,
+   "qmark": 1,
+   "checks": 0,
+   "table_html": 3
+  },
+  "https://m.blog.naver.com/eungjoo5/224389750421": {
+   "no": 7,
+   "title": "소액으로 시작하는 수익형 부동산 투자 가이드 - 오피스텔 vs 소형 상가 vs 지식산업센터 비교",
+   "len": 2909,
+   "table": true,
+   "faq": true,
+   "checklist": true,
+   "summary": true,
+   "q_head": 4,
+   "q_samples": [
+    "어떤 상품을 선택하면 좋을까요?",
+    "1. 소액 투자라면 오피스텔이 가장 무난할까요?",
+    "2. 수익률이 높은 상가가 좋은 상가인가요?",
+    "3. 지식산업센터는 일반 사무실처럼 아무 업체나 임차할 수 있나요?"
+   ],
+   "num_head": 3,
+   "qmark": 5,
+   "checks": 1,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/sun40555/224502754789": {
+   "no": 8,
+   "title": "지식산업센터 입주 업종 제한, 일반 오피스텔과의 세제 및 대출 차이",
+   "len": 1952,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/dal_light/224425823314": {
+   "no": 8,
+   "title": "지식산업센터 오피스텔 오피스 차이점 완벽 비교 가이드",
+   "len": 2141,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/sweetpoato1078/224459073880": {
+   "no": 8,
+   "title": "지식산업센터 오피스텔 차이 세금 입주자격 9월 대책까지 정리",
+   "len": 2874,
+   "table": false,
+   "faq": true,
+   "checklist": false,
+   "summary": false,
+   "q_head": 8,
+   "q_samples": [
+    "그럼 왜 이렇게 갈릴까요?",
+    "누가 들어갈 수 있나요?",
+    "세금은 어떻게 다른가요?",
+    "9월에 무엇이 발표됐나요?"
+   ],
+   "num_head": 0,
+   "qmark": 10,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/nsm0601/223712643890": {
+   "no": 10,
+   "title": "지식산업센터 실거래가 이렇게 확인하세요! 쉽게 조회하는 방법 3가지",
+   "len": 932,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/staru1/223264747280": {
+   "no": 10,
+   "title": "지식산업센터 실거래가 간편 확인 방법 정보 놓치지 마세요!",
+   "len": 1102,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/ssje8833/222976777973": {
+   "no": 10,
+   "title": "지식산업센터(공장/창고) 실거래가 조회하는법",
+   "len": 2227,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 2,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/bonuskoo/224408157917": {
+   "no": 12,
+   "title": "언제까지 미운오리새끼일까?지식산업센터의 규제완화 미분양과 공실율 해소대책 안을 본다",
+   "len": 1477,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 2,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/onbusiness_/224320585368": {
+   "no": 12,
+   "title": "2026년 지식산업센터 최대 이슈, 공실 증가와 오피스텔 전환 가능성",
+   "len": 1899,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 3,
+   "q_samples": [
+    "왜 지식산업센터 공실이 늘어나고 있을까?",
+    "오피스텔 전환, 정말 가능할까?",
+    "앞으로 시장은 어떻게 될까?"
+   ],
+   "num_head": 2,
+   "qmark": 6,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/sooheenam/223958476341": {
+   "no": 12,
+   "title": "지식산업센터, ‘애물단지’로 전락한 이유와 심각한 공실 현황",
+   "len": 2324,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 1,
+   "q_samples": [
+    "해결책은? '용도 변경'이 유일한 해법?"
+   ],
+   "num_head": 0,
+   "qmark": 2,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/nuguranam/224508466395": {
+   "no": 14,
+   "title": "지식산업센터 입주 가능 업종｜제조·지식·정보통신·벤처부터 지원시설까지, 계약 전 업종 확인법｜영등포 반....",
+   "len": 3838,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 2,
+   "q_samples": [
+    "🧾 지식산업, 어떤 업종이 해당될까요?",
+    "⚠️ 업종이 맞지 않으면 어떻게 될까요?"
+   ],
+   "num_head": 0,
+   "qmark": 4,
+   "checks": 1,
+   "table_html": 2
+  },
+  "https://m.blog.naver.com/golflotto/224513349012": {
+   "no": 13,
+   "title": "향동 지식산업센터 입주 가능 업종, 계약 전 확인할 5가지~!!/ 향동 테라탑부동산, SL행정사",
+   "len": 8567,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": true,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 17,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 4
+  },
+  "https://m.blog.naver.com/onbusiness_/224449793417": {
+   "no": 13,
+   "title": "[지식산업센터 입주 가이드] 우리 회사도 들어갈 수 있을까? 제한 업종 및 확인법 총정리",
+   "len": 1674,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 2,
+   "q_samples": [
+    "1. 지식산업센터 기본 입주 가능 업종은?",
+    "그렇다면 이 외의 일반 서비스업이나 유통업은 어떻게 될까요?"
+   ],
+   "num_head": 7,
+   "qmark": 3,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/choi_mh_factory/224417900235": {
+   "no": 14,
+   "title": "지식 산업센터 입주조건 총정리",
+   "len": 2575,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 10,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/yina0143/224505589354": {
+   "no": 14,
+   "title": "지식산업센터 공실률 43.5%, 정부 대책 이후 지금 들어가도 될까? 뜻부터 판단 기준까지 총정리",
+   "len": 4159,
+   "table": true,
+   "faq": true,
+   "checklist": true,
+   "summary": false,
+   "q_head": 3,
+   "q_samples": [
+    "Q1. 지식산업센터에 사람이 거주할 수 있나요?",
+    "Q2. 지식산업센터 분양에도 주택처럼 대출 규제가 적용되나요?",
+    "Q3. 개인도 지식산업센터를 분양받을 수 있나요?"
+   ],
+   "num_head": 12,
+   "qmark": 4,
+   "checks": 7,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/pjhseain/224446369068": {
+   "no": 15,
+   "title": "동탄 지식산업센터 전용률, 계약 전 확인할 3가지",
+   "len": 2714,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 11,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 11
+  },
+  "https://m.blog.naver.com/pjhseain/224461928604": {
+   "no": 15,
+   "title": "동탄 지식산업센터 임대시세, 전용면적 단가로 직접 비교하는 법",
+   "len": 3701,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 1,
+   "checks": 0,
+   "table_html": 13
+  },
+  "https://m.blog.naver.com/tungka/224385680386": {
+   "no": 15,
+   "title": "동탄 지식산업센터 급매 1억 4,000만원 (고층, 동탄역 주변, 즉시입주)",
+   "len": 3214,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 1,
+   "q_samples": [
+    "1억 4,000만원 지식산업센터, 어떤 분에게 적합할까요?"
+   ],
+   "num_head": 3,
+   "qmark": 1,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/sozzang119/224510024594": {
+   "no": 16,
+   "title": "전용면적 공용면적 계약면적 차이, 전용률 뜻 (사무실·지식산업센터 평수 보는 법)",
+   "len": 1183,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 3,
+   "qmark": 1,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/it-tower/224488076591": {
+   "no": 16,
+   "title": "지식산업센터 전용률이 다른 이유, 낮으면 무조건 불리할까요?",
+   "len": 3649,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 5,
+   "q_samples": [
+    "그렇다면 전용률이 낮은 지식산업센터는 무조건 불리할까요?",
+    "전용면적과 공급면적, 무엇이 다를까요?",
+    "전용률은 어떻게 계산할까요?",
+    "전용률이 낮아도 장점이 있을까요?"
+   ],
+   "num_head": 3,
+   "qmark": 5,
+   "checks": 0,
+   "table_html": 2
+  },
+  "https://m.blog.naver.com/developer137/224291426196": {
+   "no": 16,
+   "title": "지식산업센터 전용률 이해, 실제 사용면적 확인",
+   "len": 1025,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/newhongsj/224515664529": {
+   "no": 17,
+   "title": "[부동산 세법] 2026년 지식산업센터 취득세·재산세 35% 감면 조건과 추징 주의사항 총정리",
+   "len": 995,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 3,
+   "qmark": 1,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/onbusiness_/224425587831": {
+   "no": 17,
+   "title": "취득세 절세 방법과 35% 감면 조건",
+   "len": 1407,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 3,
+   "qmark": 2,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/it-tower/224462499071": {
+   "no": 17,
+   "title": "지식산업센터 취득세 35% 감면, 4년 안에 임대하면 추징될까?",
+   "len": 1914,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 3,
+   "q_samples": [
+    "1. 취득세 35% 감면 대상은?",
+    "2. 취득세는 얼마나 줄어들까?",
+    "3. 4년 안에 임대하면 추징될까?"
+   ],
+   "num_head": 5,
+   "qmark": 3,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/officegasan77/224225398249": {
+   "no": 18,
+   "title": "지식산업센터 취득세 신고 및 감면 필요서류 총정리｜놓치면 감면 못 받습니다",
+   "len": 2053,
+   "table": false,
+   "faq": false,
+   "checklist": true,
+   "summary": true,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 5,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/nstartkkh/224352407209": {
+   "no": 18,
+   "title": "지식산업센터 취득세 35% 감면 혜택, 모르면 억대 세금 폭탄 맞습니다",
+   "len": 4225,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 5,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 4
+  },
+  "https://m.blog.naver.com/lovegreenjelly/224448576116": {
+   "no": 19,
+   "title": "지식산업센터 세금혜택, 취득세·재산세 35% 감면과 부가세 환급",
+   "len": 2950,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 3,
+   "q_samples": [
+    "지식산업센터를 분양받으면 세금 혜택을 받을 수 있을까요?",
+    "💬 세금에 대해 궁금한 점이 있으신가요?",
+    "🌿 수림세무회계가 더 궁금하시다면?"
+   ],
+   "num_head": 2,
+   "qmark": 3,
+   "checks": 6,
+   "table_html": 4
+  },
+  "https://m.blog.naver.com/rcntk/224466127993": {
+   "no": 19,
+   "title": "지식산업센터 취득세 감면 추징, 일부만 임대해도 세금 토해냅니다",
+   "len": 4052,
+   "table": false,
+   "faq": true,
+   "checklist": true,
+   "summary": false,
+   "q_head": 5,
+   "q_samples": [
+    "✅1. 지산 감면, 누가 얼마나 받나요?",
+    "Q. 일부 공간만 빌려줘도 전체 면적이 추징되나요?",
+    "Q. 임대료 없이 관리비만 나눠 냈는데도 추징되나요?",
+    "Q. 4년이 지나고 팔면 괜찮나요?"
+   ],
+   "num_head": 2,
+   "qmark": 6,
+   "checks": 12,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/cutieyang3/224469409454": {
+   "no": 20,
+   "title": "지식산업센터 대출 한도와 금리 조건 및 정책자금 활용 법",
+   "len": 2619,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 1,
+   "q_samples": [
+    "덕은 DMC 지식산업센터 선납 혜택 적용 시 실제 필요한 초기 자금은 얼마일까?"
+   ],
+   "num_head": 12,
+   "qmark": 2,
+   "checks": 0,
+   "table_html": 2
+  },
+  "https://m.blog.naver.com/mongsignari/224490186359": {
+   "no": 20,
+   "title": "지식산업센터 실입주 업종 코드(제조·IT·지식기반) vs 임대사업자 취득세 감면 추징 및 대출 한도 비교",
+   "len": 4502,
+   "table": true,
+   "faq": true,
+   "checklist": false,
+   "summary": false,
+   "q_head": 2,
+   "q_samples": [
+    "사업자등록증에 '제조업'과 '도소매업'을 함께 등록해 두었는데 취득세 감면이 되나요?",
+    "분양받은 후 5년 이내에 회사가 폐업하거나 경매로 넘어가도 취득세를 추징하나요?"
+   ],
+   "num_head": 0,
+   "qmark": 4,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/mrthanks2/224498062395": {
+   "no": 20,
+   "title": "“요즘 지식산업센터 대출 40~50%밖에 안 나온다는데, 우리 법인은 실제 얼마까지 가능할까?”",
+   "len": 5136,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 7,
+   "q_samples": [
+    "정책자금과 최근 지식산업센터의 할인 분양조건을 함께 검토하면 어떨까요?",
+    "01. 지식산업센터 대출, 과거와 무엇이 달라졌을까요?",
+    "02. 4억원짜리 지식산업센터, 실제 필요한 현금은?",
+    "그렇다면 다른 금융조달 방법은 없을까요?"
+   ],
+   "num_head": 9,
+   "qmark": 10,
+   "checks": 0,
+   "table_html": 4
+  },
+  "https://finance.moneyrecipe.blog/knowledge-industry-center-purchase-loan-guide/": {
+   "no": 21,
+   "title": "2026 지식산업센터 매입대출: 분양가 80% 연 2.2% 저리로 내 사옥 만드는 정부 정책자금 활용법",
+   "len": 6287,
+   "table": true,
+   "faq": true,
+   "checklist": true,
+   "summary": false,
+   "q_head": 4,
+   "q_samples": [
+    "월세 내는 사장님만 억울한 이유, 아직도 남의 건물 좋은 일 시키시나요?",
+    "분양가 80% 조달의 비밀, 일반 은행 대출과 무엇이 다를까?",
+    "Q2. 임대 수익을 목적으로 분양받는 투자자도 정책자금을 쓸 수 있나요?",
+    "Q3. 지자체 이차보전(이자 지원)은 몇 년 동안 유지되나요?"
+   ],
+   "num_head": 0,
+   "qmark": 10,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/hilee_star/224465665159": {
+   "no": 22,
+   "title": "<동탄트램> 친환경 교통의 혁신 '동탄트램' 주요 노선도 및 사업 추진 현황 총정리",
+   "len": 3995,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 10,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 3
+  },
+  "https://m.blog.naver.com/vty4989/224518487109": {
+   "no": 22,
+   "title": "[국토저널] 화성특례시, 동탄트램 1단계 실시설계 착수보고회 개최... 2027년 하반기 본공사 착공 목표",
+   "len": 1461,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 0,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/kds6305/224496392345": {
+   "no": 22,
+   "title": "동탄트램 노선도 및 개통시기 총정리 (우선시공분 착수부터 2031년 목표까지)",
+   "len": 1465,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": true,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 3,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 1
+  },
+  "https://m.blog.naver.com/estate05/224514395196": {
+   "no": 23,
+   "title": "동탄트램 개통 언제? 위례 트램도 연기됐는데, 동탄은 2031년 말 목표 지금 어디까지",
+   "len": 1857,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 2,
+   "q_samples": [
+    "1. 위례 트램, 왜 늦어졌을까요?",
+    "그렇다면 동탄트램은 지금 어떤 단계에 있을까요?"
+   ],
+   "num_head": 3,
+   "qmark": 3,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/sudogwonnote/224505911453": {
+   "no": 23,
+   "title": "동탄 트램 개통 언제? 2026년 10월 첫 삽, 2031년 12월 목표까지 남은 단계",
+   "len": 3030,
+   "table": false,
+   "faq": true,
+   "checklist": false,
+   "summary": false,
+   "q_head": 8,
+   "q_samples": [
+    "어떤 단계가 남았나요?",
+    "1단계에는 무엇이 들어가나요?",
+    "개통 목표는 몇 번 바뀌었나요?",
+    "2031년 12월 개통은 빠듯한가요?"
+   ],
+   "num_head": 0,
+   "qmark": 8,
+   "checks": 0,
+   "table_html": 0
+  },
+  "https://m.blog.naver.com/sag0023/224514204168": {
+   "no": 24,
+   "title": "동탄역 KTX GTX 시간표 노선 주차장 위치 기차 타는 방법은?",
+   "len": 4546,
+   "table": true,
+   "faq": false,
+   "checklist": true,
+   "summary": false,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 10,
+   "qmark": 0,
+   "checks": 3,
+   "table_html": 14
+  },
+  "https://m.blog.naver.com/refreshyun/224515727423": {
+   "no": 24,
+   "title": "GTX-A 총정리 ④ 성남·구성·동탄역 공사 현황과 주변 아파트",
+   "len": 4676,
+   "table": true,
+   "faq": false,
+   "checklist": false,
+   "summary": true,
+   "q_head": 0,
+   "q_samples": [],
+   "num_head": 22,
+   "qmark": 0,
+   "checks": 0,
+   "table_html": 4
+  },
+  "https://m.blog.naver.com/dysaghwls/224469641038": {
+   "no": 24,
+   "title": "GTX-A 노선도 요금 개통 현황, 동탄에서 수서역까지 몇 분 걸릴까?",
+   "len": 1931,
+   "table": false,
+   "faq": false,
+   "checklist": false,
+   "summary": false,
+   "q_head": 1,
+   "q_samples": [
+    "GTX-A 노선도 요금 개통 현황, 동탄에서 수서역까지 몇 분 걸릴까?"
+   ],
+   "num_head": 0,
+   "qmark": 3,
+   "checks": 0,
+   "table_html": 0
+  }
+ }
+}
