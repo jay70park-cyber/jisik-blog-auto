@@ -1,61 +1,132 @@
 {
-  "week_index": 2,
-  "track": "jisik",
-  "category": "물건_검증",
-  "category_display": "물건 검증",
+  "week_index": 3,
+  "track": "local",
+  "category": "지역이슈",
+  "category_display": "동탄 지역 개발 이슈",
   "period": {
-    "start": "2026-11-16",
-    "end": "2026-12-14"
+    "start": "2026-11-19",
+    "end": "2026-12-17"
   },
   "rows": [
     {
-      "keyword": "동탄 지식산업센터 실거래가",
-      "blog": 4595,
-      "cafe": 191847,
+      "keyword": "화성 산업단지 조성",
+      "blog": 106055,
+      "cafe": 119285,
       "trend": 0.0,
-      "기회": 41.8,
+      "기회": 1.1,
       "score": 0.6
     },
     {
-      "keyword": "동탄 지식산업센터 전용률",
-      "blog": 11932,
-      "cafe": 190931,
+      "keyword": "주곡 일반산업단지",
+      "blog": 1927,
+      "cafe": 242,
       "trend": 0.0,
-      "기회": 16.0,
-      "score": 0.23
+      "기회": 0.1,
+      "score": 0.055
     },
     {
-      "keyword": "동탄 지식산업센터 시세",
-      "blog": 19069,
-      "cafe": 217329,
+      "keyword": "주곡일반산업단지",
+      "blog": 1927,
+      "cafe": 242,
       "trend": 0.0,
-      "기회": 11.4,
-      "score": 0.164
-    },
-    {
-      "keyword": "동탄 지식산업센터 매매",
-      "blog": 38523,
-      "cafe": 320800,
-      "trend": 0.0,
-      "기회": 8.3,
-      "score": 0.119
-    },
-    {
-      "keyword": "지식산업센터 분양권 전매",
-      "blog": 68210,
-      "cafe": 318894,
-      "trend": 0.0,
-      "기회": 4.7,
-      "score": 0.067
-    },
-    {
-      "keyword": "지식산업센터 등기부 확인",
-      "blog": 44365,
-      "cafe": 84093,
-      "trend": 0.0,
-      "기회": 1.9,
-      "score": 0.027
+      "기회": 0.1,
+      "score": 0.055
     }
   ],
-  "top_keyword": "동탄 지식산업센터 실거래가"
+  "top_keyword": "화성 산업단지 조성",
+  "agenda": {
+    "id": "A009",
+    "현안명": "화성 산업단지 조성",
+    "분류": "산업",
+    "단계": "보상·수용",
+    "최근진전일": "2026-12-02",
+    "진전내용": "화성 무송 일반산업단지 환경영향평가 평가항목 등의 결정내용 공개 공고",
+    "중요도": "상",
+    "키워드": "주곡 일반산업단지|주곡일반산업단지|동방 일반산업단지|동방일반산업단지|무송 일반산업단지|무송일반산업단지",
+    "메모": "주곡·동방·무송 세 곳으로 한정 (2026-10-22) · 정남·안녕 등 화성 서부 산단은 동탄 지산 수요와 닿지 않아 제외 · 새 산단이 생기면 키워드에 직접 추가해야 함",
+    "확인필요": "문구 없음",
+    "위도": "",
+    "경도": "",
+    "선정사유": "최근 14일 뉴스 1건",
+    "최근뉴스": [
+      {
+        "date": "2026-12-12",
+        "title": "탄화성은 17헥타르 규모의 산업 단지를 조성하여 8개 투자사를 유치했습니다. - Vietnam.vn"
+      }
+    ],
+    "관련고시": [
+      {
+        "date": "2025-10-24",
+        "title": "주곡 일반산업단지 계획(변경) 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=138111"
+      },
+      {
+        "date": "2026-06-26",
+        "title": "주곡 일반산업단지계획(변경) 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=147598"
+      },
+      {
+        "date": "2026-07-10",
+        "title": "주곡 일반산업단지계획 관리기본계획(변경) 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=148000"
+      },
+      {
+        "date": "2026-07-27",
+        "title": "화성 동방 일반산업단지계획(변경) 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=148428"
+      },
+      {
+        "date": "2026-08-18",
+        "title": "화성 무송일반산업단지계획(변경) 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=149141"
+      },
+      {
+        "date": "2026-09-04",
+        "title": "화성 동방 일반산업단지 관리기본계획 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=149620"
+      },
+      {
+        "date": "2026-09-09",
+        "title": "화성 동방 일반산업단지계획(변경) 승인 고시",
+        "dept": "투자유치과",
+        "board": "고시",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=149769"
+      },
+      {
+        "date": "2026-10-01",
+        "title": "화성 동방일반산업단지 준공인가 공고",
+        "dept": "투자유치과",
+        "board": "일반공고",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=150368"
+      },
+      {
+        "date": "2026-10-06",
+        "title": "토지수용재결신청서 열람 공고(무송 일반산업단지)",
+        "dept": "투자유치과",
+        "board": "일반공고",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=150377"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "화성 무송 일반산업단지 환경영향평가 평가항목 등의 결정내용 공개 공고",
+        "dept": "투자유치과",
+        "board": "일반공고",
+        "link": "https://www.hscity.go.kr/www/gosi/BD_selectNoticeDetail.do?q_notAncmtMgtNo=152687"
+      }
+    ],
+    "관련계획": [],
+    "재료수": 11
+  }
 }
