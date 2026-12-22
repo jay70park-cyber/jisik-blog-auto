@@ -473,6 +473,16 @@ jobs:
 
           check(hasattr(gd, "today_kst"), "generate_draft 에 today_kst 있음")
 
+          # 2026-12-17: OWN_IMAGES 칸 수가 늘었는데 안내문 쪽을 안 고쳐
+          # 전용 이미지가 있는 주제(트램·GTX-A)만 초안이 죽었다.
+          for nm in ("트램", "GTX-A"):
+              try:
+                  hint = gd.build_own_image_hint(
+                      {"top_keyword": nm, "agenda": {"현안명": nm}})
+                  check(bool(hint), "전용 이미지 안내 생성됨 — " + nm)
+              except Exception as e:
+                  check(False, "전용 이미지 안내 실패 — {}: {}".format(nm, e))
+
 
           # ─────────────────────────────────────────────
           section("6-2. 근거 링크가 프롬프트에 실리는가")

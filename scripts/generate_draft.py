@@ -1007,7 +1007,7 @@ def build_own_image_hint(result):
              "스톡사진보다 이것이 훨씬 낫습니다. 아래 중 **두 장**을 고르세요.",
              "한글 설명에 주제어와 종류어를 **함께** 넣어야 그 그림이 들어갑니다.",
              ""]
-    for topics, kinds, _path, caption, _src in picked:
+    for topics, kinds, _path, caption, _src, _live in picked:
         lines.append("- {}".format(caption))
         lines.append("    설명에 두 낱말을 함께 — '{}' + '{}'".format(
             topics[0], kinds[0]))
